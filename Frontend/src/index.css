@@ -1,0 +1,16 @@
+body {
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+  margin: 0;
+  padding: 0;
+  background: #f7f7f7;
+  color: #111;
+}
+input, textarea, select, button {
+  font-size: 14px;
+  padding: 6px 8px;
+  margin-top: 4px;
+}
+button {
+  cursor: pointer;
+}
+a { color: #0b63d6; text-decoration: none; }
